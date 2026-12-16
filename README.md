@@ -616,6 +616,20 @@ Potential improvements include:
 
 \- Automated experiment scheduling
 
+## Dashboard Screenshots
+
+### Benchmark Overview
+
+![EvalForge benchmark overview](docs/images/overview.png)
+
+### Benchmark Run Comparison
+
+![EvalForge comparison dashboard](docs/images/comparison.jpeg)
+
+### Individual Benchmark Results
+
+![EvalForge individual benchmark details](docs/images/benchmark-details.png)
+
 
 
 \## License
