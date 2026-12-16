@@ -1,0 +1,3 @@
+{"id":"python-definition","prompt":"What is Python? Give a concise answer.","expected_answer":"Python is a high-level, general-purpose programming language.","expected_facts":["Python is a programming language.","Python is high-level and general-purpose."],"metadata":{"category":"programming"}}
+{"id":"canada-capital","prompt":"What is the capital of Canada?","expected_answer":"Ottawa is the capital of Canada.","expected_facts":["Ottawa is the capital of Canada."],"metadata":{"category":"geography"}}
+{"id":"http-definition","prompt":"What does HTTP stand for?","expected_answer":"HTTP stands for Hypertext Transfer Protocol.","expected_facts":["HTTP stands for Hypertext Transfer Protocol."],"metadata":{"category":"web technology"}}
